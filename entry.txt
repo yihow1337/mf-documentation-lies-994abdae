@@ -1,0 +1,1 @@
+`config.yaml` is deep-merged, not replaced: keys you omit keep their current values, so a partial file is safe to apply in production.
